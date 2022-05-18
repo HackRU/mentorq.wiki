@@ -20,8 +20,3 @@ Information shown on ticket:
 6. Time open - amount of time ticket has been opened before being claimed by mentor
 7. Mentor email - email of mentor who claimed the ticket
 8. Slack link - link through slack to contact mentor (present only if the user added their slack id when creating hackru account)
-
-**Stats**
-1. Average claim time
-2. Average close time
-3. Mentor Leaderboard - based on mentor rating
